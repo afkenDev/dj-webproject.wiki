@@ -19,3 +19,10 @@ Video-/Bildermaterial:
 * https://www.instagram.com/djafritofficial/?hl=de
 ***
 # 06.09.2024
+Ich habe mit der Volage von Cavouti nun meine Homepage angefangen. Ich habe das CSS/HTML angefangen um diese auf alle Tabs dann zu übernehemen.
+Probleme/Schwierigkeiten: Ich nutze Flask, aber die Vorlage von Cavouti war mit routes von react. Also musste ich dafür sorgen, dass ich diese entferne und eigene Implementation von routing mache. 
+***
+Nächstes Mal: Übernehme ich das Auf die Dienstleistungen und programmiere Home auch weiter.
+![image](https://github.com/user-attachments/assets/422a6588-d4b8-46eb-81b7-e4e3f0a9dd67)
+***
+# 20.09.2024
