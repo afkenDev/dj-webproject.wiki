@@ -3,7 +3,7 @@ Ich habe nach einer Idee gesucht und mache als Website eine Firmenwebsite für R
 **Ursprügliche Website**: https://www.dj-suisse.com/
 ***
 Ich verbessere und entwickle sie neu und modernen mit besseren Systemen. 
-Ich nutze **Flask** um möglichst viel Proffesionalität zu erreichen.
+Ich nutze **Flask** um möglichst viel Professionalität zu erreichen.
 ***
 Ich habe das **Wireframe** gemacht: 
 https://www.figma.com/design/Td22QYyTmGXmLX0eR8r5kV/Untitled?node-id=0-1&m=dev&t=MAXNaWnYs2sKh4rj-1
