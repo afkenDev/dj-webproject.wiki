@@ -1,3 +1,4 @@
+# 30.08.2024
 Ich habe nach einer Idee gesucht und mache als Website eine Firmenwebsite für RayKen Events
 **Ursprügliche Website**: https://www.dj-suisse.com/
 ***
@@ -16,3 +17,5 @@ Video-/Bildermaterial:
 * https://www.facebook.com/DJAfrit
 * https://www.facebook.com/ChakerNouni
 * https://www.instagram.com/djafritofficial/?hl=de
+***
+# 06.09.2024
