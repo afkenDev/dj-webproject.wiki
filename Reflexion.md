@@ -25,4 +25,11 @@ Probleme/Schwierigkeiten: Ich nutze Flask, aber man muss React benutzen, also nu
 Nächstes Mal: Übernehme ich das Auf die Dienstleistungen und programmiere Home auch weiter.
 ![image](https://github.com/user-attachments/assets/422a6588-d4b8-46eb-81b7-e4e3f0a9dd67)
 ***
+# 13.09.2024
+Heute waren Prüfungen Französisch und der Unterricht war 10:10-13:25. 
+Ich hatte grosse Probleme mit Flask, da ich das nicht launchen konnte. Also habe nach Problemlösungen gesucht aber nix gefunden. Mein Problem war es, dass VS nicht erkannt hat, das ich Flask installiert hatte und alle anderen nötigen Requierments. Hat alles nichts geholfen. Dann habe ich ein altes Projekt von meinem Github heruntergeladen und versucht dieses zu starten. Und dann ging es. Also habe ich alles von diesem Project gelöscht, was im "static" Ordner war und die Flask sachen gelassen und so hat es Funktioniert. Auf der Homepage habe ich schlussendlich nicht wirklich viel machen können.
+
+Nächstes Mal richte ich alles ein und Fange mit Home an. 
+![image](https://github.com/user-attachments/assets/5a261fd4-5ae4-4738-b6ac-41bb4749081b)
+ ***
 # 20.09.2024
