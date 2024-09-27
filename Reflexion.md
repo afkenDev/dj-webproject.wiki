@@ -33,3 +33,5 @@ Nächstes Mal richte ich alles ein und Fange mit Home an.
 ![image](https://github.com/user-attachments/assets/422a6588-d4b8-46eb-81b7-e4e3f0a9dd67)
  ***
 # 20.09.2024
+OL
+# 27.09.2024
