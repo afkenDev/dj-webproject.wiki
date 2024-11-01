@@ -35,3 +35,8 @@ Nächstes Mal richte ich alles ein und Fange mit Home an.
 # 20.09.2024
 OL
 # 27.09.2024
+Ich habe mich mit Flask auseinandergesetzt und dieses YT Tutorial gemacht: https://www.youtube.com/watch?v=45P3xQPaYxc
+# 25.10.2024
+gefehlt
+# 01.11.2024
+
