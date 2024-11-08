@@ -39,4 +39,10 @@ Ich habe mich mit Flask auseinandergesetzt und dieses YT Tutorial gemacht: https
 # 25.10.2024
 gefehlt
 # 01.11.2024
-
+Ich habe mir einen grossen Überblick darüber verschaffen, was ich alles brauche und wie ich die Seite umsetzen will.
+Dafür habe ich Trends angeschaut und verscheidene "Termin-Buchungs-Websiten". 
+Ich mache einen Y2K Style, der dennoch Luxuriös aussehen wird. 
+Ich muss es Hochzeits/Geburtstags/Hotels Orientiert sein. 
+Ich möchte sehr smoothe Scrolling einbetten. 
+# 08.11.2024
+Ich habe
