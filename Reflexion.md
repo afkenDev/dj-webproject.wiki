@@ -49,4 +49,4 @@ Ich habe die Issues auf dem Board implementier und meine Aufgaben genau terminie
 Bezüglich dem Projekt habe ich es geordnet und das Logo von RayKen-Events gesucht, und auf jegliche Verwendungszwecke vorbereitet.
 
 ![image](https://github.com/user-attachments/assets/aa213f65-4cb1-4fab-81db-36db287313d5)
-
+# 15.11.2024
