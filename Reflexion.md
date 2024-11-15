@@ -45,4 +45,7 @@ Ich mache einen Y2K Style, der dennoch Luxuriös aussehen wird.
 Ich muss es Hochzeits/Geburtstags/Hotels Orientiert sein. 
 Ich möchte sehr smoothe Scrolling einbetten. 
 # 08.11.2024
-Ich habe
+Ich habe die Issues auf dem Board implementier und meine Aufgaben genau terminiert, damit ich genau weiss, wann ich was machen muss. 
+Bezüglich dem Projekt habe ich es geordnet und das Logo von RayKen-Events gesucht, und auf jegliche Verwendungszwecke vorbereitet. 
+![image](https://github.com/user-attachments/assets/aa213f65-4cb1-4fab-81db-36db287313d5)
+
