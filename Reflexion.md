@@ -51,3 +51,8 @@ Bezüglich dem Projekt habe ich es geordnet und das Logo von RayKen-Events gesuc
 ![image](https://github.com/user-attachments/assets/aa213f65-4cb1-4fab-81db-36db287313d5)
 # 15.11.2024
 genaue beschreibung des *CSS*: viel besseres css, was luxuriös aussieht und gleichgeiztig leicht Y2K, es ist für ein DJ buchungsseite, RayKen Events. Das Logo: Schwarz und weiss, nutze farbpallette: #000000, #FFFBFC, #C9C0C0, #D6BA3B, #22384E
+# 22.11.2024
+Ich habe zwar die Homepage fast fertig geamcht, aber den ganzen Zwischenstand ausversehen gelöscht. Ich habe github gepulled und den alten stand dann verloren. 
+# 29.11.2024
+Ich habe mithilfe von meinen alten ChatGPT Verläufen einen kleinen Teil Wiederherstellen können. Ich habe halt nun einfach weiter gemacht aber bin mit der Deadline sehr im Rückzug, da ich sehr viel Zeit verloren habe und leider auch bisschen Motivation (es war ärgerlich).
+# 06.11.2024
