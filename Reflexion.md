@@ -57,3 +57,8 @@ Ich habe zwar die Homepage fast fertig geamcht, aber den ganzen Zwischenstand au
 Ich habe mithilfe von meinen alten ChatGPT Verläufen einen kleinen Teil Wiederherstellen können. Ich habe halt nun einfach weiter gemacht aber bin mit der Deadline sehr im Rückzug, da ich sehr viel Zeit verloren habe und leider auch bisschen Motivation (es war ärgerlich).
 # 06.12.2024
 Nun ich habe den Header der gesamten Website fertiggestellt, resposive hinzugefügt. 
+# 13.12.2024
+gefehlt
+# 20.12.2024
+gefehlt
+# 10.01.2025
