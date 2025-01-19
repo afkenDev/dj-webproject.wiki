@@ -150,3 +150,19 @@ def contact():
         return redirect(url_for('views.contact'))
 
     return render_template('contact.html')
+```
+# Persönliche Gesamt-Reflexion
+
+In den letzten Monaten habe ich mich intensiv mit der Entwicklung einer professionellen Website für RayKen Events beschäftigt. Dieser Prozess war eine wertvolle Lernreise, bei der ich sowohl technische als auch kreative Fähigkeiten ausbauen konnte.
+
+Zu Beginn war ich noch unsicher, wie ich die verschiedenen Technologien kombinieren sollte, insbesondere Flask und React. Durch das Durcharbeiten von Tutorials und das Experimentieren mit beiden Frameworks habe ich jedoch gelernt, wie man eine Website effizient aufbaut und die Stärken beider Technologien nutzt. Insbesondere Flask hat sich als flexibles Werkzeug für das Backend erwiesen, während React eine interaktive Benutzeroberfläche ermöglichte.
+
+Die Arbeit mit CSS und HTML war herausfordernd, aber auch sehr bereichernd. Ich habe gelernt, wie wichtig es ist, auf Details wie Farben, Layouts und Benutzerführung zu achten, um eine benutzerfreundliche und ansprechende Website zu erstellen. Besonders der Übergang zu einem luxuriösen **Y2K-Stil** war spannend und hat meine kreativen Fähigkeiten gefordert.
+
+Ein weiteres Highlight war die Implementierung der responsiven Gestaltung, bei der ich viel über die Anpassung von Websites an verschiedene Geräte gelernt habe. Das brachte mich dazu, mehr über UX/UI-Design nachzudenken und wie wichtig es ist, eine konsistente Benutzererfahrung zu schaffen.
+
+Die größte Herausforderung war jedoch der Verlust meines Fortschritts, als ich versehentlich den aktuellen Stand der Website gelöscht habe. Diese Situation war frustrierend, aber sie lehrte mich, wie wichtig es ist, regelmäßige Backups zu machen und den Überblick über die Versionskontrolle zu behalten. Ich habe auch gelernt, geduldig zu sein und mich nicht entmutigen zu lassen, selbst wenn unerwartete Probleme auftreten.
+
+Trotz dieser Rückschläge konnte ich mein Projekt weiterentwickeln und am Ende eine funktionale und ansprechende Website präsentieren. Ich bin stolz auf die Fortschritte, die ich gemacht habe, und freue mich darauf, noch mehr über Webentwicklung zu lernen. Es hat mir nicht nur geholfen, technische Fähigkeiten zu verbessern, sondern auch mein kreatives Denken und Problemlösungsfähigkeiten zu schärfen.
+
+Zusammenfassend war dieses Projekt für mich eine wertvolle Erfahrung, die mir gezeigt hat, wie vielseitig und herausfordernd Webentwicklung sein kann. Es hat mir auch die Bedeutung von Ausdauer und kontinuierlichem Lernen nähergebracht, um Probleme zu überwinden und neue Fähigkeiten zu entwickeln.
