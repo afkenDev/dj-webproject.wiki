@@ -9,6 +9,8 @@ Ich werde die Website neu gestalten und modernisieren, um sie benutzerfreundlich
 Nächstes Mal werde ich alles einrichten und mit der Startseite beginnen.  
 ![image](https://github.com/user-attachments/assets/5a261fd4-5ae4-4738-b6ac-41bb4749081b)
 
+
+
 **Video-/Bildermaterial**:  
 - [dj-suisse.com](https://www.dj-suisse.com/)  
 - [YouTube Channel](https://www.youtube.com/@DJAFRIT)  
@@ -151,6 +153,31 @@ def contact():
         
     return render_template('contact.html')
 
+Nun ich hatte Probleme mit dem Absenden, da ich keinen Key setzte: ## Fehler: `RuntimeError: The session is unavailable because no secret key was set.`
+
+Dieser Fehler tritt auf, wenn Flask versucht, mit Session-Daten zu arbeiten (z. B. Flash-Nachrichten anzuzeigen), aber keine `secret_key` für die Session gesetzt wurde. Flask benötigt diesen Schlüssel, um die Daten in der Session zu verschlüsseln und zu sichern.
+
+### Lösung: Setzen eines `secret_key`
+
+Um den Fehler zu beheben, musst du einen `secret_key` für deine Flask-Anwendung festlegen. Dies ist notwendig, um Session-Daten sicher zu verarbeiten.
+
+1. **Was ist der `secret_key`?**
+   Der `secret_key` ist ein geheimer Schlüssel, der von Flask verwendet wird, um Daten, die in der Session gespeichert werden, zu verschlüsseln. Wenn dieser Schlüssel nicht gesetzt ist, wird die Anwendung keine Flash-Nachrichten oder ähnliche Funktionen, die auf Sessions angewiesen sind, korrekt ausführen.
+
+2. **Wie setzt man den `secret_key`?**
+   Der `secret_key` sollte in der Flask-Anwendungsinitialisierung gesetzt werden. Du kannst dies in der Datei tun, in der du deine Flask-App definierst (z. B. `app.py` oder `main.py`):
+
+   ```python
+   from flask import Flask
+
+   app = Flask(__name__)
+
+   # Setze den secret_key für die Session
+   app.secret_key = 'dein_geheimer_schlüssel_hier'
+
+Nach erfolgreichem Absenden sieht es so aus: 
+
+![image](https://github.com/user-attachments/assets/57693c75-9afa-496c-a836-5b5b3a914a0b)
 
 
 Leider hatte ich zu wenig Zeit bis zur Abgabe (20.01.2025). Deshalb habe ich zwei wichtige Features ausgelassen: die **Sprachumschaltung** (DE/EN/FR) und das **Impressum**. Falls die Website in Betrieb genommen wird, werde ich diese später nachrüsten (es fehlen auch noch viele andere Elemente, die mit dem Kunden besprochen werden müssen).  
