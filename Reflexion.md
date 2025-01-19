@@ -1,15 +1,11 @@
-# 30.08.2024  
-Ich habe nach einer Idee gesucht und beschlossen, eine Firmenwebsite für RayKen Events zu erstellen.  
-**Ursprüngliche Website**: [dj-suisse.com](https://www.dj-suisse.com/)
+# 30.08.2024
+Nach einigen Überlegungen habe ich mich entschieden, eine neue Website für **RayKen Events** zu erstellen, die die bestehende Seite **dj-suisse.com** ersetzen wird. Ziel ist es, eine modernisierte, benutzerfreundliche und funktionale Website zu entwickeln, die professionell und flexibel ist. Für die Umsetzung setze ich auf **Flask**, um eine solide Grundlage für die Weiterentwicklung zu bieten.
 
-Ich werde die Website neu gestalten und modernisieren, um sie benutzerfreundlicher und funktionaler zu machen. Als Basis nutze ich **Flask**, um Professionalität und Flexibilität zu gewährleisten.  
+**Aktuelle Website**: [dj-suisse.com](https://www.dj-suisse.com/)  
+**Wireframe**: [Figma-Link](https://www.figma.com/design/Td22QYyTmGXmLX0eR8r5kV/Untitled?node-id=0-1&m=dev&t=MAXNaWnYs2sKh4rj-1)
 
-**Wireframe**: [Figma-Link](https://www.figma.com/design/Td22QYyTmGXmLX0eR8r5kV/Untitled?node-id=0-1&m=dev&t=MAXNaWnYs2sKh4rj-1)  
-
-Nächstes Mal werde ich alles einrichten und mit der Startseite beginnen.  
+Mein nächster Schritt wird sein, die Grundstruktur der Seite einzurichten und mit der Gestaltung der Startseite zu beginnen.  
 ![image](https://github.com/user-attachments/assets/5a261fd4-5ae4-4738-b6ac-41bb4749081b)
-
-
 
 **Video-/Bildermaterial**:  
 - [dj-suisse.com](https://www.dj-suisse.com/)  
@@ -21,18 +17,18 @@ Nächstes Mal werde ich alles einrichten und mit der Startseite beginnen.
 
 ---
 
-# 06.09.2024  
+# 06.09.2024
 Ich habe mit der Homepage begonnen und das **CSS/HTML** entwickelt, um es auf alle Tabs anzuwenden.  
-**Probleme/Schwierigkeiten**: Da ich **Flask** nutze, aber **React** auch erforderlich ist, arbeite ich mit beiden Technologien. Ich habe ein [Video-Tutorial](https://www.youtube.com/watch?v=7LNl2JlZKHA) angesehen, um das zu lernen.  
+**Probleme/Schwierigkeiten**: Da ich **Flask** nutze, aber **React** auch erforderlich ist, arbeite ich mit beiden Technologien. Ich habe ein [Video-Tutorial](https://www.youtube.com/watch?v=7LNl2JlZKHA) angesehen, um das zu lernen.
 
 Nächstes Mal werde ich die **Dienstleistungen** hinzufügen und die Startseite weiterentwickeln.  
 ![image](https://github.com/user-attachments/assets/422a6588-d4b8-46eb-81b7-e4e3f0a9dd67)
 
 ---
 
-# 13.09.2024  
+# 13.09.2024
 Heute fanden die Französisch-Prüfungen statt (Unterricht von 10:10-13:25).  
-Ich hatte große Probleme mit Flask, da ich die Anwendung nicht starten konnte. Nach längerer Fehlersuche fand ich heraus, dass VS Code nicht erkannte, dass Flask und alle nötigen Anforderungen installiert waren. Ich löste das Problem, indem ich ein altes Projekt von meinem GitHub heruntergeladen habe, das funktionierte. Nachdem ich die **static**-Dateien gelöscht hatte, funktionierte es wieder. Leider konnte ich auf der Homepage nicht viel weitermachen.  
+Ich hatte große Probleme mit Flask, da ich die Anwendung nicht starten konnte. Nach längerer Fehlersuche fand ich heraus, dass VS Code nicht erkannte, dass Flask und alle nötigen Anforderungen installiert waren. Ich löste das Problem, indem ich ein altes Projekt von meinem GitHub heruntergeladen habe, das funktionierte. Nachdem ich die **static**-Dateien gelöscht hatte, funktionierte es wieder. Leider konnte ich auf der Homepage nicht viel weitermachen.
 
 Nächstes Mal werde ich alles einrichten und mit der Startseite beginnen.  
 ![image](https://github.com/user-attachments/assets/422a6588-d4b8-46eb-81b7-e4e3f0a9dd67)
@@ -109,8 +105,7 @@ Fehlte
 ---
 
 # 17.01.2025 - 19.01.2025  
-Ich habe in den letzten Tagen viel nachzuholen gehabt und mich intensiv mit einer **kompletten Überarbeitung** des Projekts beschäftigt.  
-Dabei habe ich die bestehenden HTML- und CSS-Dateien überarbeitet und umfangreiche **Anpassungen** vorgenommen, um die Website moderner und ansprechender zu gestalten.  
+Ich habe in den letzten Tagen viel nachzuholen gehabt und mich intensiv mit einer **kompletten Überarbeitung** des Projekts beschäftigt. Dabei habe ich die bestehenden HTML- und CSS-Dateien überarbeitet und umfangreiche **Anpassungen** vorgenommen, um die Website moderner und ansprechender zu gestalten.
 
 **Was ich gemacht habe:**  
 - **CSS-Optimierung**: Ich habe das CSS so überarbeitet, dass es sowohl optisch ansprechend als auch funktional ist. Die Farben und das Layout passen nun besser zum **Luxus- und Y2K-Stil**. Dabei habe ich einen **Goldton** als Akzentfarbe verwendet und den Kontrast zur **schwarzen** Grundfarbe optimiert. Außerdem wurde das **responsive Design** verbessert.  
@@ -119,8 +114,8 @@ Dabei habe ich die bestehenden HTML- und CSS-Dateien überarbeitet und umfangrei
 - **Hero Section und Buttons**: Ich habe eine neue Hero-Section mit einem **hinterlegten Bild** und **verblendetem Text** eingebaut. Die **Call-to-Action-Buttons** wurden verbessert, um die Benutzerführung zu optimieren.  
 - **Bilder und Video**: Ich habe optimierte **Bilder** und **Videos** eingebaut, die ich aus den gesammelten Quellen gewonnen habe. Dabei wurde auf schnelle Ladezeiten geachtet.
 
+Für ein Email-Backend hat mir die Zeit nicht ausgereicht, da es sehr komplex ist und ev. sogar Geld kosten würde. Da ich bereits mit Flask viel Zeit und Gelerntes investiert habe, habe ich mein Backend eine Formularverarbeitung gemacht.
 
-Für ein Email-Backend hat mir die Zeit nicht ausgereicht, da es sehr komplex ist und ev. sogar Geld kosten würde. Da ich bereits mit Flask viel Zeit und Gelerntes investiert habe, habe ich mein Backend eine Formularverarbeitung gemacht. 
 ## Backend: Kontaktformular in Flask
 
 Um das Kontaktformular auf der Website zu verarbeiten, wurde im Flask-Backend eine Route und eine entsprechende Funktion erstellt, die die übermittelten Formulardaten entgegennimmt und verarbeitet.
@@ -142,43 +137,3 @@ def contact():
         event_type = request.form.get('event_type')
         event_location = request.form.get('event_location')
         guest_count = request.form.get('guest_count')
-        desired_service = request.form.get('desired_service')
-        event_date = request.form.get('event_date')
-        message = request.form.get('message')
-        
-        # Hier kannst du die Daten speichern oder per E-Mail versenden
-        
-        flash('Vielen Dank für Ihre Nachricht! Wir melden uns bei Ihnen.', 'success')
-        return redirect(url_for('views.contact'))  # Nach dem Absenden zurück zur Seite
-        
-    return render_template('contact.html')
-
-Nun ich hatte Probleme mit dem Absenden, da ich keinen Key setzte: ## Fehler: `RuntimeError: The session is unavailable because no secret key was set.`
-
-Dieser Fehler tritt auf, wenn Flask versucht, mit Session-Daten zu arbeiten (z. B. Flash-Nachrichten anzuzeigen), aber keine `secret_key` für die Session gesetzt wurde. Flask benötigt diesen Schlüssel, um die Daten in der Session zu verschlüsseln und zu sichern.
-
-### Lösung: Setzen eines `secret_key`
-
-Um den Fehler zu beheben, musst du einen `secret_key` für deine Flask-Anwendung festlegen. Dies ist notwendig, um Session-Daten sicher zu verarbeiten.
-
-1. **Was ist der `secret_key`?**
-   Der `secret_key` ist ein geheimer Schlüssel, der von Flask verwendet wird, um Daten, die in der Session gespeichert werden, zu verschlüsseln. Wenn dieser Schlüssel nicht gesetzt ist, wird die Anwendung keine Flash-Nachrichten oder ähnliche Funktionen, die auf Sessions angewiesen sind, korrekt ausführen.
-
-2. **Wie setzt man den `secret_key`?**
-   Der `secret_key` sollte in der Flask-Anwendungsinitialisierung gesetzt werden. Du kannst dies in der Datei tun, in der du deine Flask-App definierst (z. B. `app.py` oder `main.py`):
-
-   ```python
-   from flask import Flask
-
-   app = Flask(__name__)
-
-   # Setze den secret_key für die Session
-   app.secret_key = 'dein_geheimer_schlüssel_hier'
-
-Nach erfolgreichem Absenden sieht es so aus: 
-
-![image](https://github.com/user-attachments/assets/57693c75-9afa-496c-a836-5b5b3a914a0b)
-
-
-Leider hatte ich zu wenig Zeit bis zur Abgabe (20.01.2025). Deshalb habe ich zwei wichtige Features ausgelassen: die **Sprachumschaltung** (DE/EN/FR) und das **Impressum**. Falls die Website in Betrieb genommen wird, werde ich diese später nachrüsten (es fehlen auch noch viele andere Elemente, die mit dem Kunden besprochen werden müssen).  
-![image](https://github.com/user-attachments/assets/76797553-4609-4049-b62e-78709a4f0995)
