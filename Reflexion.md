@@ -137,3 +137,16 @@ def contact():
         event_type = request.form.get('event_type')
         event_location = request.form.get('event_location')
         guest_count = request.form.get('guest_count')
+        event_location = request.form.get('event_location')
+        date = request.form.get('date')
+        
+        # Formularvalidierung (z.B. Felder überprüfen)
+        if not name or not email:
+            flash('Bitte füllen Sie alle Pflichtfelder aus.', 'error')
+            return redirect(url_for('views.contact'))
+        
+        # Hier könnten wir die Daten in einer Datenbank speichern oder eine E-Mail senden
+        flash('Ihre Anfrage wurde erfolgreich gesendet.', 'success')
+        return redirect(url_for('views.contact'))
+
+    return render_template('contact.html')
