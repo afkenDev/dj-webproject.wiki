@@ -67,3 +67,19 @@ gefehlt
 # 20.12.2024
 gefehlt
 # 10.01.2025
+gefehlt
+# 17.01.2025-19.01.2025
+
+Ich habe sehr viel gefehlt und hatte deshalb viel nachzuholen. Als erstes habe ich mich um eine **komplette Überarbeitung** des Projekts gekümmert. Ich habe das bestehende HTML und CSS durchgearbeitet und umfangreiche **Anpassungen vorgenommen**, um die Website zu modernisieren und ansprechender zu gestalten. 
+
+
+**Was ich gemacht habe:**
+- **CSS-Optimierung**: Ich habe das CSS komplett überarbeitet, damit es sowohl visuell ansprechend als auch funktional ist. Die Farben und das Layout wurden so angepasst, dass sie besser zum **Luxus- und Y2K-Stil** passen. Dabei habe ich mit einem **Goldton** als Akzentfarbe gearbeitet und den Kontrast zur **schwarzen** Grundfarbe optimiert. Die **responsive Anpassung** wurde ebenfalls verbessert.
+  
+- **HTML-Überarbeitung**: Ich habe die HTML-Struktur verfeinert, **Klassen und IDs** hinzugefügt, um die **Seitenstruktur** klarer zu definieren und die Navigation benutzerfreundlicher zu gestalten.
+
+- **Navigation und Struktur**: Die **Navbar** wurde optimiert, um auf allen Geräten gut zu funktionieren. Dabei wurden die **Bootstrap- und eigene CSS-Stile kombiniert**.
+
+- **Hero Section und Buttons**: Ich habe eine neue Hero-Section mit **hinterlegtem Bild** und **verblendetem Text** eingebaut. Die **Call-to-Action-Buttons** sind jetzt klarer und schöner gestaltet, was zu einer besseren Benutzerführung führt.
+
+- **Bilder und Video**: Ich habe optimierte **Bilder** und **Video-Material** aus den Quellen, die ich bereits gesammelt habe, eingebaut. Es wurde auf schnelle Ladezeiten geachtet.
