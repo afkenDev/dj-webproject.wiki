@@ -117,5 +117,41 @@ Dabei habe ich die bestehenden HTML- und CSS-Dateien überarbeitet und umfangrei
 - **Hero Section und Buttons**: Ich habe eine neue Hero-Section mit einem **hinterlegten Bild** und **verblendetem Text** eingebaut. Die **Call-to-Action-Buttons** wurden verbessert, um die Benutzerführung zu optimieren.  
 - **Bilder und Video**: Ich habe optimierte **Bilder** und **Videos** eingebaut, die ich aus den gesammelten Quellen gewonnen habe. Dabei wurde auf schnelle Ladezeiten geachtet.
 
+
+Für ein Email-Backend hat mir die Zeit nicht ausgereicht, da es sehr komplex ist und ev. sogar Geld kosten würde. Da ich bereits mit Flask viel Zeit und Gelerntes investiert habe, habe ich mein Backend eine Formularverarbeitung gemacht. 
+## Backend: Kontaktformular in Flask
+
+Um das Kontaktformular auf der Website zu verarbeiten, wurde im Flask-Backend eine Route und eine entsprechende Funktion erstellt, die die übermittelten Formulardaten entgegennimmt und verarbeitet.
+
+### Flask-Route und Formularverarbeitung
+
+Die Route `/contact` wurde mit der Methode `POST` konfiguriert, um die Formulardaten zu empfangen, wenn der Benutzer das Formular absendet.
+
+```python
+from flask import render_template, request, redirect, url_for, flash
+
+@views.route('/contact', methods=['GET', 'POST'])
+def contact():
+    if request.method == 'POST':
+        # Formularfelder abrufen
+        name = request.form.get('name')
+        phone = request.form.get('phone')
+        email = request.form.get('email')
+        event_type = request.form.get('event_type')
+        event_location = request.form.get('event_location')
+        guest_count = request.form.get('guest_count')
+        desired_service = request.form.get('desired_service')
+        event_date = request.form.get('event_date')
+        message = request.form.get('message')
+        
+        # Hier kannst du die Daten speichern oder per E-Mail versenden
+        
+        flash('Vielen Dank für Ihre Nachricht! Wir melden uns bei Ihnen.', 'success')
+        return redirect(url_for('views.contact'))  # Nach dem Absenden zurück zur Seite
+        
+    return render_template('contact.html')
+
+
+
 Leider hatte ich zu wenig Zeit bis zur Abgabe (20.01.2025). Deshalb habe ich zwei wichtige Features ausgelassen: die **Sprachumschaltung** (DE/EN/FR) und das **Impressum**. Falls die Website in Betrieb genommen wird, werde ich diese später nachrüsten (es fehlen auch noch viele andere Elemente, die mit dem Kunden besprochen werden müssen).  
 ![image](https://github.com/user-attachments/assets/76797553-4609-4049-b62e-78709a4f0995)
