@@ -83,3 +83,7 @@ Ich habe sehr viel gefehlt und hatte deshalb viel nachzuholen. Als erstes habe i
 - **Hero Section und Buttons**: Ich habe eine neue Hero-Section mit **hinterlegtem Bild** und **verblendetem Text** eingebaut. Die **Call-to-Action-Buttons** sind jetzt klarer und schöner gestaltet, was zu einer besseren Benutzerführung führt.
 
 - **Bilder und Video**: Ich habe optimierte **Bilder** und **Video-Material** aus den Quellen, die ich bereits gesammelt habe, eingebaut. Es wurde auf schnelle Ladezeiten geachtet.
+
+Nun, ich hatte zu wenig Zeit bis Abgabe (20.01.2025) . Ich habe also 2 Sachen ganz ausgelassen. Die Sprachenänderung von DE/EN/FR und das Impressum. Falls die Website wirklich in den Einsatz kommen sollte wird dies nachgerüstet (es fehlen sowieso noch mehr Sachen und Überabeitung mit dem Kunden). 
+![image](https://github.com/user-attachments/assets/76797553-4609-4049-b62e-78709a4f0995)
+
